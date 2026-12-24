@@ -1,5 +1,5 @@
 ---
-name: task_design
+name: task-design
 description: Спроектировать задачи разработки по Ready-требованиям.
 ---
 

@@ -1,5 +1,5 @@
 ---
-name: requirements_review
+name: requirement-review
 description: Провести статический анализ требований из Confluence
 ---
 
